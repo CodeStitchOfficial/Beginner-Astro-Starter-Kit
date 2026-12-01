@@ -1,3 +1,6 @@
+> [!WARNING]
+> December 2026 - This kit is no longer actively maintained. Its dependencies will no longer be updated.
+
 <h3 align="center">Beginner Astro Starter Kit</h3>
 
   <p align="center">
